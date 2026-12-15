@@ -1,0 +1,7 @@
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+statsforecast>=1.7     # optional: faster Croston/ETS at scale; pipeline falls back to statsmodels
+scikit-learn>=1.4
+pyarrow>=15            # parquet I/O for warehouse-scale extracts

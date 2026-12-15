@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+.DS_Store
+coverage
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.venv/
+.vercel
+.netlify
+test-results
+playwright-report
